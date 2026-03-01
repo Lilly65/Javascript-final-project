@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.card1, .card2, .card3, .card4, .card5, .card6, .card7, .card8{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#cs-container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #494949;
+    text-align: center;
+    height: 300px;
+    width: 100vh;
+    border-radius: 4px;
+    text-align: center;
+    background-color: rgb(33, 33, 33);
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#dog-container, #cat-container, #weather-container, #wiki-container, #nonsense-container, #catfact-container, #noise-container{
+    height: 300px;
+    width: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+    
+    border: 1px solid #494949;
+    border-radius: 4px;
+    text-align: center;
+    background-color: rgb(33, 33, 33);
+}
+
+#dog-container img{
+    height: 150px;
+    margin: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+
+#cat-container img{
+    height: 150px;
+    margin: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+
+#wiki-container img{
+    height: 150px;
+}
+
+#noise-container img{
+    height: 280px
+}
+
+label{
+    color: white;
+}
+
+h1{
+    color: white;
+}
+
+.noise-input-container{
+    margin-bottom: 10px;
+}
+
+.box {
+    width: 80px;
+    height: 80px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}
